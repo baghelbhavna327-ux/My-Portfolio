@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | IT Engineering Student Portfolio</title>
+  <style>
+    :root {
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --border: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+      font-size: 18px;
+      padding: 32px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      background: #0b1220;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.95rem;
+    }
+
+    .nav a.active {
+      color: #0b1220;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .project {
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 18px;
+      background: #0b1220;
+    }
+
+    .project p {
+      margin-top: 8px;
+    }
+
+    .project ul {
+      margin-top: 12px;
+      margin-left: 20px;
+      color: #cbd5e1;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="card nav">
+      <a href="portfolio.html">Introduction</a>
+      <a href="skills.html">Skills</a>
+      
+      <a href="projects.html" class="active">Projects</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="card">
+      <h1>My Projects</h1>
+      <p class="subtitle">
+        A few academic and personal projects that showcase my learning.
+      </p>
+
+      <div class="project-grid">
+        <article class="project">
+          
+
+        <article class="project">
+          <h2>Personal Portfolio Website (HTML &amp; CSS)</h2>
+          <p>
+            Designed a responsive multi-page portfolio using only HTML and CSS
+            to present introduction, skills, hobbies, projects, and contact.
+          </p>
+          <ul>
+            <li>Created separate pages with linked navigation.</li>
+            <li>Improved typography, spacing, and card-based layout.</li>
+          </ul>
+        </article>
+
+        
+      </div>
+
+      <p class="subtitle" style="margin-top: 24px; margin-bottom: 0;">
+        I am continuously adding new projects as I learn advanced concepts.
+      </p>
+    </section>
+
+    <footer>&copy; 2026 Bhavna Baghel | Projects</footer>
+  </main>
+</body>
+</html>

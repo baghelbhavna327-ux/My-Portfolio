@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introduction | IT Engineering Student Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --chip: #1f2937;
+      --border: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+      font-size: 18px;
+      padding: 32px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      background: #0b1220;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.95rem;
+    }
+
+    .nav a.active {
+      color: #0b1220;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      object-fit: cover;
+      background: #0b1220;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #f8fafc;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--text);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .chip {
+      background: var(--chip);
+      color: #d1d5db;
+      border: 1px solid #334155;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .detail-list {
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+      color: #dbeafe;
+    }
+
+    .detail-list li {
+      margin-left: 20px;
+    }
+
+    .section-text {
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 640px) {
+      .intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .profile-photo {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="card nav">
+      <a href="portfolio.html" class="active">Introduction</a>
+      <a href="skills.html">Skills</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="card intro">
+      <img src="my-photo.jpg.jpeg" alt="Profile photo" class="profile-photo" />
+      <div>
+        <h1>Bhavna Baghel</h1>
+        <p class="subtitle">IT Engineering Student</p>
+        <p>
+          Hello! I am an enthusiastic Information Technology engineering
+          student with a strong interest in software development,
+          problem-solving, and modern technologies.
+        </p>
+        <p class="note">I am a member of Amity Coding Club.</p>
+        <p class="note">I am a fresher.</p>
+        <p class="note">
+            This portfolio highlights my skills, hobbies, projects, and contact
+            information. I am eager to learn and grow in the tech industry.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p class="section-text">
+        I am currently focused on improving my core programming fundamentals and
+        web development skills. I enjoy taking classroom concepts and turning
+        them into practical mini-projects that solve real-world problems.
+      </p>
+      <p class="section-text">
+        As a member of Amity Coding Club, I actively participate in coding
+        discussions, peer learning sessions, and technical events that help me
+        stay updated with industry trends.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Career Objective</h2>
+      <p class="section-text">
+        My goal is to become a skilled software engineer who can build clean,
+        scalable, and user-friendly applications. I am looking for internship
+        opportunities where I can contribute to real projects and learn from
+        experienced mentors.
+      </p>
+      <ul class="detail-list">
+        
+        <li>Learning web projects with better UI and performance.</li>
+        <li>Contribute to collaborative development using Git and GitHub.</li>
+      </ul>
+    </section>
+
+    <footer>&copy; 2026 Bhavna Baghel | Introduction</footer>
+  </main>
+</body>
+</html>

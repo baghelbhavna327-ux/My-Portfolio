@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | IT Engineering Student Portfolio</title>
+  <style>
+    :root {
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --chip: #1f2937;
+      --border: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+      font-size: 18px;
+      padding: 32px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      background: #0b1220;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.95rem;
+    }
+
+    .nav a.active {
+      color: #0b1220;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .chip {
+      background: var(--chip);
+      color: #d1d5db;
+      border: 1px solid #334155;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .skill-block {
+      margin-top: 24px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .skill-block h2 {
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    .skill-block p {
+      color: #dbeafe;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="card nav">
+      <a href="portfolio.html">Introduction</a>
+      <a href="skills.html" class="active">Skills</a>
+      
+      <a href="projects.html">Projects</a>
+      <a href="hobbies.html">Hobbies</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="card">
+      <h1>My Skills</h1>
+      <p class="subtitle">Technologies I am currently learning and using.</p>
+      <ul class="chip-list">
+        <li class="chip">C</li>
+        <li class="chip">C++</li>
+        <li class="chip">HTML</li>
+        <li class="chip">CSS</li>
+        <li class="chip">JavaScript</li>
+      </ul>
+      <p class="subtitle">Tools which I have work on</p>
+      <ul class="chip-list">
+        <li class="chip">Visual Studio</li>
+        <li class="chip">Github</li>
+        <li class="chip">Turbo c++</li>
+        
+      </ul>
+
+
+      <div class="skill-block">
+        <h2>Technical Strengths</h2>
+        <p>
+          I am comfortable with programming fundamentals, basic object-oriented
+          concepts, and front-end development using HTML, CSS, and JavaScript.
+          I can build responsive pages and simple dynamic web features.
+        </p>
+      </div>
+
+      <div class="skill-block">
+        <h2>Currently Improving</h2>
+        <p>
+          I am currently improving my web development skills by practicing
+          responsive design, writing cleaner HTML and CSS, and creating more
+          polished page layouts. My focus is to build user-friendly interfaces
+          with better structure, spacing, and visual consistency.
+        </p>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 Bhavna Baghel | Skills</footer>
+  </main>
+</body>
+</html>

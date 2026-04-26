@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hobbies | IT Engineering Student Portfolio</title>
+  <style>
+    :root {
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --chip: #1f2937;
+      --border: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+      font-size: 18px;
+      padding: 32px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      background: #0b1220;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.95rem;
+    }
+
+    .nav a.active {
+      color: #0b1220;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .chip {
+      background: var(--chip);
+      color: #d1d5db;
+      border: 1px solid #334155;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .hobby-text {
+      margin-top: 20px;
+      color: #dbeafe;
+    }
+
+    .timeline {
+      margin-top: 18px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .timeline-item {
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 14px;
+      background: #0b1220;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="card nav">
+      <a href="portfolio.html">Introduction</a>
+      <a href="skills.html">Skills</a>
+      
+      <a href="projects.html">Projects</a>
+      <a href="hobbies.html" class="active">Hobbies</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="card">
+      <h1>My Hobbies</h1>
+      <p class="subtitle">Activities : I enjoy in my free time.</p>
+      <ul class="chip-list">
+        <li class="chip">Reading tech blogs</li>
+        <li class="chip">Coding side projects</li>
+        <li class="chip">Playing chess</li>
+        <li class="chip">Gardening</li>
+        <li class="chip">Listening to music</li>
+        <li class="chip">Traveling</li>
+      </ul>
+
+      <p class="hobby-text">
+        My hobbies help me stay creative and balanced. They also improve my
+        concentration, communication, and problem-solving mindset, which are
+        useful for both academics and software development.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>Daily:</strong> Reading short technical articles,practice
+          coding for consistency and listening to music.
+        </div>
+        <div class="timeline-item">
+          <strong>Weekly:</strong> Playing chess,Gardening and exploring one new concept
+          or tool in programming.
+        </div>
+        <div class="timeline-item">
+          <strong>Occasionally:</strong> Traveling and exploring new places to
+          refresh and gain new perspectives.
+        </div>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 Bhavna Baghel | Hobbies</footer>
+  </main>
+</body>
+</html>

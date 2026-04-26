@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | IT Engineering Student Portfolio</title>
+  <style>
+    :root {
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --border: #1f2937;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.8;
+      font-size: 18px;
+      padding: 32px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      background: #0b1220;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.95rem;
+    }
+
+    .nav a.active {
+      color: #0b1220;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .contact-box {
+      border: 1px solid #334155;
+      background: #0b1220;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .availability {
+      margin-top: 20px;
+      color: #cbd5e1;
+    }
+
+    a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="card nav">
+      <a href="portfolio.html">Introduction</a>
+      <a href="skills.html">Skills</a>
+     
+      <a href="projects.html">Projects</a>
+       <a href="hobbies.html">Hobbies</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <section class="card">
+      <h1>Contact Me</h1>
+      <p class="subtitle">
+        Feel free to reach out for internships, collaborations, or project work.
+      </p>
+
+      <div class="contact-list">
+        <p class="contact-box">Email: <a href="mailto:baghelbhavna327@gmail.com">baghelbhavna327@gmail.com</a></p>
+        <p class="contact-box">Phone: +91 9244368566</p>
+        <p class="contact-box">
+          LinkedIn:
+          <a href="https://www.linkedin.com/in/bhavna-baghel-628876404" target="_blank" rel="noopener noreferrer">
+           https://www.linkedin.com/in/bhavna-baghel-628876404
+          </a>
+        </p>
+        <p class="contact-box">
+          GitHub:
+          <a href="https://github.com/baghelbhavna327-ux" target="_blank" rel="noopener noreferrer">
+            https://github.com/baghelbhavna327-ux
+          </a>
+        </p>
+      </div>
+
+      <p class="availability">
+        I usually respond within 24 hours. Feel free to contact me for
+        internship opportunities, project collaboration, and technical
+        discussions.
+      </p>
+    </section>
+
+    <footer>&copy; 2026 Bhavna Baghel | Contact</footer>
+  </main>
+</body>
+</html>
